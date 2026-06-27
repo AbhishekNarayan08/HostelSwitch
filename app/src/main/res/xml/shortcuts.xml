@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <capability android:name="actions.intent.OPEN_APP_FEATURE">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.example.hostelswitch"
+            android:targetClass="com.example.hostelswitch.MainActivity">
+            <url-template android:value="hostelswitch://{@feature}" />
+        </intent>
+    </capability>
+
+    <shortcut
+        android:shortcutId="action_one"
+        android:shortcutShortLabel="@string/fan_on_label"
+        android:enabled="true">
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding android:key="feature" android:value="fan/on" />
+        </capability-binding>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="action_two"
+        android:shortcutShortLabel="@string/fan_off_label"
+        android:enabled="true">
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding android:key="feature" android:value="fan/off" />
+        </capability-binding>
+    </shortcut>
+
+</shortcuts>

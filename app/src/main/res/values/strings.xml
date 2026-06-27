@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">HostelSwitch</string>
+    <string name="fan_on_label">Action One</string>
+    <string name="fan_off_label">Action Two</string>
+    <string name="light_up_label">Action Three</string>
+    <string name="light_down_label">Action Four</string>
+</resources>
